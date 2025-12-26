@@ -1,0 +1,15 @@
+# Folders
+get-started-aws
+tutorials
+
+# Terraform
+*.lock.hcl
+*.tfstate
+*.tfstate.backup
+*.tfvars
+*.tfvars.example
+*.tfvars.json
+*.tfvars.lock
+
+# System
+.DS_Store
